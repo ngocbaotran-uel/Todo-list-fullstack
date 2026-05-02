@@ -32,7 +32,7 @@ function Home() {
             <Create/>{
                 todos.length === 0
                 ? 
-                <div> No Record </div>
+                <div> Add your first task! </div>
                 :
                 todos.map(todo =>(
                     <div className="task" key={todo._id}>

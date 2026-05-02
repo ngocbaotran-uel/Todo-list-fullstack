@@ -3,20 +3,17 @@
   flex-direction: column;
   align-items: center;
 }
-.title {
-  text-decoration: overline;
-  text-shadow: 0cqmax;
-}
+
 .create_form input {
   width: 300px;
   padding: 10px;
   height: 20px;
-  border-bottom: 2px solid;
+  border: 2px solid rgba(0, 0, 0, 0.767);
   background-color: rgb(249, 211, 211);
   outline: none
 }
 .create_form button {
-padding: 12px;
+padding: 10px 15px;
 background-color: rgb(255, 171, 171);
 color: black;
 cursor:pointer
